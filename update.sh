@@ -13,7 +13,6 @@ REPOS=(
     "vendor/qcom/opensource/thermal-hal:cnb"
     "hardware/xiaomi:cnb"
     "device/xiaomi/vili:cnb"
-    "device/xiaomi/vili-kernel:cnb"
     "kernel/xiaomi/sm8350:calcite"
     "vendor/xiaomi/vili:cnb"
 )

@@ -34,9 +34,8 @@ REPOS=(
     # Xiaomi Hardware HAL
     "Neoteric-OS:android_hardware_xiaomi:hardware/xiaomi:cnb"
 
-    # Unified Device, Prebuilt Kernel, Kernel Headers Source & Proprietary Vendor Trees
+    # Unified Device, Kernel Source & Proprietary Vendor Trees
     "pa-vili:device_xiaomi_vili:device/xiaomi/vili:cnb"
-    "pa-vili:device_xiaomi_vili-kernel:device/xiaomi/vili-kernel:cnb"
     "pa-vili:kernel_xiaomi_sm8350:kernel/xiaomi/sm8350:calcite"
     "pa-vili:proprietary_vendor_xiaomi_vili:vendor/xiaomi/vili:cnb"
 )

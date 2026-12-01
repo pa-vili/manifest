@@ -70,9 +70,8 @@ git clone https://github.com/pa-vili/android_hardware_qcom_thermal.git -b cnb ve
 # Xiaomi Hardware HAL
 git clone https://github.com/Neoteric-OS/android_hardware_xiaomi.git -b cnb hardware/xiaomi
 
-# Unified Device, Kernel & Vendor Trees
+# Unified Device, Kernel Source & Vendor Trees
 git clone https://github.com/pa-vili/device_xiaomi_vili.git -b cnb device/xiaomi/vili
-git clone --depth=1 https://github.com/pa-vili/device_xiaomi_vili-kernel.git -b cnb device/xiaomi/vili-kernel
 git clone --depth=1 https://github.com/pa-vili/kernel_xiaomi_sm8350.git -b calcite kernel/xiaomi/sm8350
 git clone --depth=1 https://github.com/pa-vili/proprietary_vendor_xiaomi_vili.git -b cnb vendor/xiaomi/vili
 ```

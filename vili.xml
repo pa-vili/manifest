@@ -47,13 +47,9 @@
              remote="neoteric"
              revision="cnb" />
 
-    <!-- Unified Device, Prebuilt Kernel & Vendor Trees -->
+    <!-- Unified Device, Kernel Source & Vendor Trees -->
     <project path="device/xiaomi/vili"
              name="device_xiaomi_vili"
-             remote="pa-vili"
-             revision="cnb" />
-    <project path="device/xiaomi/vili-kernel"
-             name="device_xiaomi_vili-kernel"
              remote="pa-vili"
              revision="cnb" />
     <project path="kernel/xiaomi/sm8350"

@@ -1,6 +1,6 @@
 # Neoteric OS (`cnb`) Manifest for Xiaomi 11T Pro (`vili`)
 
-This repository provides the local manifest and setup guide for building **Neoteric OS (`cnb`, Android 17)** for the **Xiaomi 11T Pro (`vili`)** using the unified device tree and Qualcomm Snapdragon 888 5G (`sm8350` / `lahaina`) HALs.
+This repository provides the local manifest and setup guide for building **Neoteric OS (`cnb`, Android 17)** for the **Xiaomi 11T Pro (`vili`)** with inline SM8350 kernel build and Qualcomm Snapdragon 888 5G (`sm8350` / `lahaina`) HALs.
 
 All device, vendor, and SM8350 HAL repositories are sourced from [**pa-vili**](https://github.com/pa-vili) and [**Neoteric-OS**](https://github.com/Neoteric-OS).
 
@@ -70,9 +70,11 @@ git clone https://github.com/pa-vili/android_hardware_qcom_thermal.git -b cnb ve
 # Xiaomi Hardware HAL
 git clone https://github.com/Neoteric-OS/android_hardware_xiaomi.git -b cnb hardware/xiaomi
 
-# Unified Device, Kernel Source & Vendor Trees
+# Device, Kernel Source & Vendor Trees
+git clone https://github.com/pa-vili/device_xiaomi_sm8350-common.git -b cnb device/xiaomi/sm8350-common
 git clone https://github.com/pa-vili/device_xiaomi_vili.git -b cnb device/xiaomi/vili
 git clone --depth=1 https://github.com/pa-vili/kernel_xiaomi_sm8350.git -b calcite kernel/xiaomi/sm8350
+git clone --depth=1 https://github.com/pa-vili/proprietary_vendor_xiaomi_sm8350-common.git -b cnb vendor/xiaomi/sm8350-common
 git clone --depth=1 https://github.com/pa-vili/proprietary_vendor_xiaomi_vili.git -b cnb vendor/xiaomi/vili
 ```
 

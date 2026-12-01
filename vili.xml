@@ -47,7 +47,11 @@
              remote="neoteric"
              revision="cnb" />
 
-    <!-- Unified Device, Kernel Source & Vendor Trees -->
+    <!-- Device, Kernel Source & Vendor Trees -->
+    <project path="device/xiaomi/sm8350-common"
+             name="device_xiaomi_sm8350-common"
+             remote="pa-vili"
+             revision="cnb" />
     <project path="device/xiaomi/vili"
              name="device_xiaomi_vili"
              remote="pa-vili"
@@ -57,6 +61,10 @@
              remote="pa-vili"
              revision="calcite"
              clone-depth="1" />
+    <project path="vendor/xiaomi/sm8350-common"
+             name="proprietary_vendor_xiaomi_sm8350-common"
+             remote="pa-vili"
+             revision="cnb" />
     <project path="vendor/xiaomi/vili"
              name="proprietary_vendor_xiaomi_vili"
              remote="pa-vili"

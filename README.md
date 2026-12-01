@@ -23,6 +23,26 @@ repo sync -c -j$(nproc --all) --force-sync --no-clone-bundle --no-tags
 
 ---
 
+## Alternative: Standalone Clone Script
+
+If syncing or cloning trees manually outside `repo` (replaces conflicting CLO thermal/NXP trees automatically):
+
+```bash
+# Default clone (shallow for prebuilt kernel and vendor blobs)
+curl -sL https://raw.githubusercontent.com/pa-vili/manifest/cnb/clone.sh | bash
+
+# Full history clone for all repositories
+curl -sL https://raw.githubusercontent.com/pa-vili/manifest/cnb/clone.sh | bash -s -- --full
+
+# Shallow clone (--depth 1) for all repositories
+curl -sL https://raw.githubusercontent.com/pa-vili/manifest/cnb/clone.sh | bash -s -- --shallow
+
+# Sync / update all repositories
+curl -sL https://raw.githubusercontent.com/pa-vili/manifest/cnb/update.sh | bash
+```
+
+---
+
 ## Method 2: Manual Clone Setup
 
 From the root of your synced Neoteric OS (`cnb`) source tree:

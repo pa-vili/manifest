@@ -2,21 +2,14 @@
 <manifest>
     <remote name="pa-vili"
             fetch="https://github.com/pa-vili"
-            revision="calcite" />
+            revision="cnb" />
 
-    <!-- Remove conflicting stock/platform projects -->
-    <remove-project name="platform/hardware/qcom/bootctrl" />
-    <remove-project name="platform/vendor/qcom/opensource/thermal-hal" />
-    <remove-project name="AOSPA/android_hardware_qcom_bootctrl" />
-    <remove-project name="AOSPA/android_hardware_qcom_thermal" />
+    <!-- Remove conflicting CLO / platform HALs replaced for lahaina/sm8350 -->
+    <remove-project name="platform/hardware/qcom/thermal" />
+    <remove-project name="platform/vendor/nxp/opensource/halimpl" />
+    <remove-project name="platform/vendor/nxp/opensource/hidlimpl" />
 
-    <!-- QTI QRD Vendor Blobs -->
-    <project path="vendor/qcom/qrd"
-             name="vendor_qcom_qrd"
-             remote="pa-vili"
-             revision="uvite" />
-
-    <!-- NXP NFC HAL & HIDL -->
+    <!-- NXP NFC HAL & HIDL (SN100X) -->
     <project path="vendor/nxp/opensource/halimpl"
              name="android_vendor_nxp_opensource_halimpl"
              remote="pa-vili"
@@ -26,20 +19,22 @@
              remote="pa-vili"
              revision="vauxite-SN100X-legacy" />
 
-    <!-- Hardware HAL Implementations -->
-    <project path="vendor/qcom/opensource/audio-hal/primary-hal"
+    <!-- SM8350 QCOM CAF Hardware HALs -->
+    <project path="hardware/qcom-caf/sm8350/audio"
              name="android_hardware_qcom_audio"
              remote="pa-vili"
-             revision="calcite-888" />
-    <project path="hardware/qcom/display"
+             revision="calcite-888">
+        <linkfile src="configs" dest="vendor/qcom/opensource/audio-hal/primary-hal/configs" />
+    </project>
+    <project path="hardware/qcom-caf/sm8350/display"
              name="android_hardware_qcom_display"
              remote="pa-vili"
              revision="calcite-888" />
-    <project path="hardware/qcom/gps"
+    <project path="hardware/qcom-caf/sm8350/gps"
              name="android_hardware_qcom_gps"
              remote="pa-vili"
              revision="calcite-legacy-component" />
-    <project path="hardware/qcom/media"
+    <project path="hardware/qcom-caf/sm8350/media"
              name="android_hardware_qcom_media"
              remote="pa-vili"
              revision="calcite-888" />
@@ -47,30 +42,32 @@
              name="android_hardware_qcom_thermal"
              remote="pa-vili"
              revision="calcite-legacy" />
+
+    <!-- Xiaomi Hardware HAL -->
     <project path="hardware/xiaomi"
              name="android_hardware_xiaomi"
-             remote="pa-vili"
-             revision="calcite" />
+             remote="neoteric"
+             revision="cnb" />
 
-    <!-- Device & Vendor Trees -->
+    <!-- Device, Prebuilt Kernel & Vendor Trees -->
     <project path="device/xiaomi/vili"
              name="device_xiaomi_vili"
              remote="pa-vili"
-             revision="calcite" />
+             revision="cnb" />
     <project path="device/xiaomi/sm8350-common"
              name="device_xiaomi_sm8350-common"
              remote="pa-vili"
-             revision="calcite" />
+             revision="cnb" />
     <project path="device/xiaomi/vili-kernel"
              name="device_xiaomi_vili-kernel"
              remote="pa-vili"
-             revision="calcite" />
+             revision="cnb" />
     <project path="vendor/xiaomi/vili"
              name="proprietary_vendor_xiaomi_vili"
              remote="pa-vili"
-             revision="calcite" />
+             revision="cnb" />
     <project path="vendor/xiaomi/sm8350-common"
              name="proprietary_vendor_xiaomi_sm8350-common"
              remote="pa-vili"
-             revision="calcite" />
+             revision="cnb" />
 </manifest>

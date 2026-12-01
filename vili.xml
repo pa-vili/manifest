@@ -19,17 +19,15 @@
              remote="pa-vili"
              revision="vauxite-SN100X-legacy" />
 
-    <!-- SM8350 QCOM CAF Hardware HALs -->
+    <!-- SM8350 QCOM CAF Hardware HALs (Neoteric-OS based) -->
     <project path="hardware/qcom-caf/sm8350/audio"
              name="android_hardware_qcom_audio"
              remote="pa-vili"
-             revision="calcite-888">
-        <linkfile src="configs" dest="vendor/qcom/opensource/audio-hal/primary-hal/configs" />
-    </project>
+             revision="cnb-8350" />
     <project path="hardware/qcom-caf/sm8350/display"
              name="android_hardware_qcom_display"
              remote="pa-vili"
-             revision="calcite-888" />
+             revision="cnb-8350" />
     <project path="hardware/qcom-caf/sm8350/gps"
              name="android_hardware_qcom_gps"
              remote="pa-vili"
@@ -37,11 +35,11 @@
     <project path="hardware/qcom-caf/sm8350/media"
              name="android_hardware_qcom_media"
              remote="pa-vili"
-             revision="calcite-888" />
+             revision="cnb-8350" />
     <project path="vendor/qcom/opensource/thermal-hal"
              name="android_hardware_qcom_thermal"
              remote="pa-vili"
-             revision="calcite-legacy" />
+             revision="cnb" />
 
     <!-- Xiaomi Hardware HAL -->
     <project path="hardware/xiaomi"
@@ -49,13 +47,9 @@
              remote="neoteric"
              revision="cnb" />
 
-    <!-- Device, Prebuilt Kernel & Vendor Trees -->
+    <!-- Unified Device, Prebuilt Kernel & Vendor Trees -->
     <project path="device/xiaomi/vili"
              name="device_xiaomi_vili"
-             remote="pa-vili"
-             revision="cnb" />
-    <project path="device/xiaomi/sm8350-common"
-             name="device_xiaomi_sm8350-common"
              remote="pa-vili"
              revision="cnb" />
     <project path="device/xiaomi/vili-kernel"

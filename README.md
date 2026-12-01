@@ -1,8 +1,8 @@
 # Neoteric OS (`cnb`) Manifest for Xiaomi 11T Pro (`vili`)
 
-This repository provides the local manifest and setup guide for building **Neoteric OS (`cnb`, Android 17)** for the **Xiaomi 11T Pro (`vili`)** based on Qualcomm Snapdragon 888 5G (`sm8350` / `lahaina`).
+This repository provides the local manifest and setup guide for building **Neoteric OS (`cnb`, Android 17)** for the **Xiaomi 11T Pro (`vili`)** using the unified device tree and Qualcomm Snapdragon 888 5G (`sm8350` / `lahaina`) HALs.
 
-All device/vendor repositories are sourced from [**pa-vili**](https://github.com/pa-vili) and [**Neoteric-OS**](https://github.com/Neoteric-OS).
+All device, vendor, and SM8350 HAL repositories are sourced from [**pa-vili**](https://github.com/pa-vili) and [**Neoteric-OS**](https://github.com/Neoteric-OS).
 
 ---
 
@@ -34,27 +34,24 @@ rm -rf vendor/nxp/opensource/halimpl
 rm -rf vendor/nxp/opensource/hidlimpl
 ```
 
-### 2. Clone HAL, Device, Kernel & Proprietary Trees
+### 2. Clone HAL, Unified Device, Kernel & Proprietary Trees
 ```bash
 # NXP NFC HAL & HIDL (SN100X)
 git clone https://github.com/pa-vili/android_vendor_nxp_opensource_halimpl.git -b vauxite-SN100X-legacy vendor/nxp/opensource/halimpl
 git clone https://github.com/pa-vili/android_vendor_nxp_opensource_hidlimpl.git -b vauxite-SN100X-legacy vendor/nxp/opensource/hidlimpl
 
-# SM8350 QCOM CAF Hardware HALs
-git clone https://github.com/pa-vili/android_hardware_qcom_audio.git -b calcite-888 hardware/qcom-caf/sm8350/audio
-mkdir -p vendor/qcom/opensource/audio-hal/primary-hal
-ln -sfn ../../../../hardware/qcom-caf/sm8350/audio/configs vendor/qcom/opensource/audio-hal/primary-hal/configs
-git clone https://github.com/pa-vili/android_hardware_qcom_display.git -b calcite-888 hardware/qcom-caf/sm8350/display
+# SM8350 QCOM CAF Hardware HALs (Neoteric-OS based)
+git clone https://github.com/pa-vili/android_hardware_qcom_audio.git -b cnb-8350 hardware/qcom-caf/sm8350/audio
+git clone https://github.com/pa-vili/android_hardware_qcom_display.git -b cnb-8350 hardware/qcom-caf/sm8350/display
 git clone https://github.com/pa-vili/android_hardware_qcom_gps.git -b calcite-legacy-component hardware/qcom-caf/sm8350/gps
-git clone https://github.com/pa-vili/android_hardware_qcom_media.git -b calcite-888 hardware/qcom-caf/sm8350/media
-git clone https://github.com/pa-vili/android_hardware_qcom_thermal.git -b calcite-legacy vendor/qcom/opensource/thermal-hal
+git clone https://github.com/pa-vili/android_hardware_qcom_media.git -b cnb-8350 hardware/qcom-caf/sm8350/media
+git clone https://github.com/pa-vili/android_hardware_qcom_thermal.git -b cnb vendor/qcom/opensource/thermal-hal
 
 # Xiaomi Hardware HAL
 git clone https://github.com/Neoteric-OS/android_hardware_xiaomi.git -b cnb hardware/xiaomi
 
-# Device, Kernel & Vendor Trees
+# Unified Device, Kernel & Vendor Trees
 git clone https://github.com/pa-vili/device_xiaomi_vili.git -b cnb device/xiaomi/vili
-git clone https://github.com/pa-vili/device_xiaomi_sm8350-common.git -b cnb device/xiaomi/sm8350-common
 git clone https://github.com/pa-vili/device_xiaomi_vili-kernel.git -b cnb device/xiaomi/vili-kernel
 git clone https://github.com/pa-vili/proprietary_vendor_xiaomi_vili.git -b cnb vendor/xiaomi/vili
 git clone https://github.com/pa-vili/proprietary_vendor_xiaomi_sm8350-common.git -b cnb vendor/xiaomi/sm8350-common

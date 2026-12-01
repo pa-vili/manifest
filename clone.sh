@@ -32,7 +32,7 @@ REPOS=(
     "pa-vili:android_hardware_qcom_thermal:vendor/qcom/opensource/thermal-hal:cnb"
 
     # Xiaomi Hardware HAL
-    "Neoteric-OS:android_hardware_xiaomi:hardware/xiaomi:cnb"
+    "pa-vili:android_hardware_xiaomi:hardware/xiaomi:cnb"
 
     # Device, Kernel Source & Proprietary Vendor Trees
     "pa-vili:device_xiaomi_sm8350-common:device/xiaomi/sm8350-common:cnb"

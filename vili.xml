@@ -44,7 +44,7 @@
     <!-- Xiaomi Hardware HAL -->
     <project path="hardware/xiaomi"
              name="android_hardware_xiaomi"
-             remote="neoteric"
+             remote="pa-vili"
              revision="cnb" />
 
     <!-- Device, Kernel Source & Vendor Trees -->

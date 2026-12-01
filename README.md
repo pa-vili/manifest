@@ -68,7 +68,7 @@ git clone https://github.com/pa-vili/android_hardware_qcom_media.git -b cnb-8350
 git clone https://github.com/pa-vili/android_hardware_qcom_thermal.git -b cnb vendor/qcom/opensource/thermal-hal
 
 # Xiaomi Hardware HAL
-git clone https://github.com/Neoteric-OS/android_hardware_xiaomi.git -b cnb hardware/xiaomi
+git clone https://github.com/pa-vili/android_hardware_xiaomi.git -b cnb hardware/xiaomi
 
 # Device, Kernel Source & Vendor Trees
 git clone https://github.com/pa-vili/device_xiaomi_sm8350-common.git -b cnb device/xiaomi/sm8350-common

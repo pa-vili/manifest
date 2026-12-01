@@ -56,6 +56,11 @@
              name="device_xiaomi_vili-kernel"
              remote="pa-vili"
              revision="cnb" />
+    <project path="kernel/xiaomi/sm8350"
+             name="kernel_xiaomi_sm8350"
+             remote="pa-vili"
+             revision="calcite"
+             clone-depth="1" />
     <project path="vendor/xiaomi/vili"
              name="proprietary_vendor_xiaomi_vili"
              remote="pa-vili"

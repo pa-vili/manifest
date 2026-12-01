@@ -60,8 +60,4 @@
              name="proprietary_vendor_xiaomi_vili"
              remote="pa-vili"
              revision="cnb" />
-    <project path="vendor/xiaomi/sm8350-common"
-             name="proprietary_vendor_xiaomi_sm8350-common"
-             remote="pa-vili"
-             revision="cnb" />
 </manifest>

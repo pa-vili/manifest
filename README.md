@@ -74,7 +74,6 @@ git clone https://github.com/Neoteric-OS/android_hardware_xiaomi.git -b cnb hard
 git clone https://github.com/pa-vili/device_xiaomi_vili.git -b cnb device/xiaomi/vili
 git clone https://github.com/pa-vili/device_xiaomi_vili-kernel.git -b cnb device/xiaomi/vili-kernel
 git clone https://github.com/pa-vili/proprietary_vendor_xiaomi_vili.git -b cnb vendor/xiaomi/vili
-git clone https://github.com/pa-vili/proprietary_vendor_xiaomi_sm8350-common.git -b cnb vendor/xiaomi/sm8350-common
 ```
 
 ---

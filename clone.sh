@@ -38,7 +38,6 @@ REPOS=(
     "pa-vili:device_xiaomi_vili:device/xiaomi/vili:cnb"
     "pa-vili:device_xiaomi_vili-kernel:device/xiaomi/vili-kernel:cnb"
     "pa-vili:proprietary_vendor_xiaomi_vili:vendor/xiaomi/vili:cnb"
-    "pa-vili:proprietary_vendor_xiaomi_sm8350-common:vendor/xiaomi/sm8350-common:cnb"
 )
 
 echo "=========================================================="

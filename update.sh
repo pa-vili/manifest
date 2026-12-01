@@ -15,7 +15,6 @@ REPOS=(
     "device/xiaomi/vili:cnb"
     "device/xiaomi/vili-kernel:cnb"
     "vendor/xiaomi/vili:cnb"
-    "vendor/xiaomi/sm8350-common:cnb"
 )
 
 echo "=========================================================="
